@@ -112,11 +112,24 @@ streamlit run app.py
 ```
 
 این پروژه با هدف فراهم‌کردن بستری سبک و کاربردی برای تحلیل داده‌ها توسعه یافته است.
-## Application Preview
+## Application Screenshots
 
-![Autonomous Data Analyst Dashboard](screenshots/dashboard.png.jpg)
+### Dashboard
+![Dashboard](screenshots/dashboard.png.jpg)
 
-## پیش‌نمایش برنامه
+### Data Profiling – Overview
+![Data Profiling 1](screenshots/data-profiling1.jpg)
 
-نمایی از محیط تحلیلگر هوشمند داده:
-![نمای داشبورد برنامه](screenshots/dashboard.png.jpg)
+### Data Profiling – Details
+![Data Profiling 2](screenshots/data-profiling2.jpg)
+
+## تصاویر محیط برنامه
+
+### داشبورد اصلی
+![داشبورد](screenshots/dashboard.png.jpg)
+
+### پروفایل‌سازی داده‌ها – نمای اول
+![پروفایل داده‌ها ۱](screenshots/data-profiling1.jpg)
+
+### پروفایل‌سازی داده‌ها – نمای دوم
+![پروفایل داده‌ها ۲](screenshots/data-profiling2.jpg)
