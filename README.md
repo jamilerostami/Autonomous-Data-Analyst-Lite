@@ -114,9 +114,9 @@ streamlit run app.py
 این پروژه با هدف فراهم‌کردن بستری سبک و کاربردی برای تحلیل داده‌ها توسعه یافته است.
 ## Application Preview
 
-![Autonomous Data Analyst Dashboard](screenshots/dashboard.png)
+![Autonomous Data Analyst Dashboard](screenshots/dashboard.png.jpg)
 
 ## پیش‌نمایش برنامه
 
 نمایی از محیط تحلیلگر هوشمند داده:
-![نمای داشبورد برنامه](screenshots/dashboard.png)
+![نمای داشبورد برنامه](screenshots/dashboard.png.jpg)
