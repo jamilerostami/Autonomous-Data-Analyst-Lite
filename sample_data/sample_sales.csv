@@ -1,0 +1,7 @@
+order_id,product,category,price,quantity,city
+1001,Laptop,Electronics,1200,1,Berlin
+1002,Mouse,Accessories,25,3,Hamburg
+1003,Keyboard,Accessories,45,2,Munich
+1004,Monitor,Electronics,300,1,Berlin
+1005,Laptop,Electronics,1200,2,Hamburg
+1006,Headphones,Accessories,80,2,Frankfurt
