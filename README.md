@@ -130,21 +130,25 @@ flowchart TD
 ## Application Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png.jpg)
+![Dashboard](screenshots/dashboard-en.jpg)
 
 ### Data Profiling – Overview
-![Data Profiling 1](screenshots/data-profiling1.jpg)
+![Data Profiling 1](screenshots/profiling-en1.jpg)
 
 ### Data Profiling – Details
-![Data Profiling 2](screenshots/data-profiling2.jpg)
+![Data Profiling 2](screenshots/profiling-en2.jpg)
+
 
 ## تصاویر محیط برنامه
 
-### داشبورد اصلی
-![داشبورد](screenshots/dashboard.png.jpg)
+### داشبورد
+
+![داشبورد](screenshots/dashboard-fa.jpg)
 
 ### پروفایل‌سازی داده‌ها – نمای اول
-![پروفایل داده‌ها ۱](screenshots/data-profiling1.jpg)
+
+![پروفایل داده‌ها ۱](screenshots/profiling-fa1.jpg)
 
 ### پروفایل‌سازی داده‌ها – نمای دوم
-![پروفایل داده‌ها ۲](screenshots/data-profiling2.jpg)
+
+![پروفایل داده‌ها ۲](screenshots/profiling-fa2.jpg)
