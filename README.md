@@ -112,6 +112,22 @@ streamlit run app.py
 ```
 
 این پروژه با هدف فراهم‌کردن بستری سبک و کاربردی برای تحلیل داده‌ها توسعه یافته است.
+## System Architecture
+
+The following diagram illustrates the overall workflow and architecture of Autonomous Data Analyst Lite.
+
+```mermaid
+flowchart TD
+    A["CSV / Excel Upload"] --> B["Data Loader"]
+    B --> C["Data Profiler"]
+    C --> D["Data Cleaner"]
+    D --> E["Data Analyzer"]
+    E --> F["Data Visualizer"]
+    E --> G["Report Generator"]
+    F --> H["Streamlit Dashboard"]
+    G --> H
+```
+
 ## Application Screenshots
 
 ### Dashboard
