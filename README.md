@@ -112,7 +112,7 @@ streamlit run app.py
 ```
 
 این پروژه با هدف فراهم‌کردن بستری سبک و کاربردی برای تحلیل داده‌ها توسعه یافته است.
-## System Architecture
+   ## System Architecture
 
 The following diagram illustrates the overall workflow and architecture of Autonomous Data Analyst Lite.
 
@@ -127,7 +127,6 @@ flowchart TD
     F --> H["Streamlit Dashboard"]
     G --> H
 ```
-
 ## Application Screenshots
 
 ### Dashboard
